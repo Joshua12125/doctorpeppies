@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an Online Appointment with a Licensed Provider | Doctor Peppies</title>
+<meta name="description" content="Book an appointment to start an online consultation. An independent licensed U.S. provider reviews every order, and a licensed U.S. pharmacy prepares anything prescribed. Prescription only.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..800&family=DM+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--berry:#a3246d;--berry2:#7d1853;--deep:#3d0f2c;--pink:#fbeaf3;--pink2:#f6d3e4;--bg:#fffafc;--text:#40283a;--muted:#6f5a68;--line:#efd9e5;
+--head:'Fraunces',Georgia,'Times New Roman',serif;--body:'DM Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.05rem/1.65 var(--body);padding-bottom:70px;overflow-x:hidden}
+a{color:var(--berry)}:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px;position:relative}
+h1,h2,h3{font-family:var(--head);line-height:1.08;margin:0 0 .5em;color:var(--deep);letter-spacing:-.015em;font-weight:650}
+h1{font-size:clamp(2.6rem,6.2vw,4.7rem)}h2{font-size:clamp(1.9rem,3.8vw,2.9rem)}h3{font-size:1.2rem;font-family:var(--body);font-weight:700;letter-spacing:0}
+em,.it{font-style:italic;color:var(--berry)}
+p{margin:0 0 1em;max-width:62ch}.small{font-size:.9rem;color:var(--muted)}.lede{color:var(--muted);max-width:60ch;font-size:1.1rem}
+.notice{background:var(--deep);color:#f2d8e6;font:500 .8rem/1.4 var(--body);text-align:center;padding:9px 16px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;position:relative;z-index:2}
+.logo{height:54px;width:auto;display:block}
+nav{display:flex;align-items:center;gap:26px}nav a{font:500 .95rem var(--body);color:var(--text);text-decoration:none}nav a:hover{color:var(--berry)}
+.btn{background:var(--berry);color:#fff!important;border:0;border-radius:999px;padding:16px 30px;font:700 1.05rem var(--body);cursor:pointer;text-decoration:none;display:inline-block;box-shadow:0 10px 28px rgba(163,36,109,.35);transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{background:var(--berry2);transform:translateY(-2px);box-shadow:0 14px 34px rgba(163,36,109,.45)}
+.btn.sm{padding:11px 22px;font-size:.93rem;box-shadow:none}.btn.ghost{background:transparent;color:var(--berry)!important;border:2px solid var(--berry);box-shadow:none}
+.btn.ghost:hover{background:var(--pink)}.btn.white{background:#fff;color:var(--berry)!important;box-shadow:0 10px 30px rgba(0,0,0,.2)}.btn.white:hover{background:var(--pink)}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.heroBg{position:absolute;inset:0;overflow:hidden;z-index:0;pointer-events:none}
+.heroBg::before,.heroBg::after{content:"";position:absolute;border-radius:50%;filter:blur(70px)}
+.heroBg::before{width:560px;height:560px;right:-120px;top:-80px;background:radial-gradient(circle,rgba(214,94,158,.4),transparent 65%);animation:drift 16s ease-in-out infinite alternate}
+.heroBg::after{width:460px;height:460px;left:-140px;bottom:-120px;background:radial-gradient(circle,rgba(246,160,200,.5),transparent 65%);animation:drift 20s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(50px,30px)}}
+.hero{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:30px 0 76px}
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--pink);border:1px solid var(--pink2);border-radius:999px;padding:7px 15px;font:600 .85rem var(--body);color:var(--berry2);margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--berry)}
+.hero p.lead{font-size:1.22rem}
+.checks{display:flex;gap:18px;flex-wrap:wrap;margin-top:20px;font:600 .9rem var(--body);color:var(--muted)}.checks span::before{content:"✓ ";color:var(--berry)}
+.phone{position:relative;border-radius:30px;background:#fff;padding:24px;max-width:410px;width:100%;justify-self:center;border:1px solid var(--pink2);box-shadow:0 30px 70px rgba(125,24,83,.22),0 0 0 8px rgba(255,255,255,.6);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.phone .meta{display:flex;justify-content:space-between;font:600 .8rem var(--body);color:var(--muted)}
+.phone .bar{height:7px;border-radius:7px;background:var(--pink);overflow:hidden;margin:8px 0 18px}.phone .bar b{display:block;height:100%;width:50%;background:linear-gradient(90deg,var(--berry),#d65e9e);border-radius:7px}
+.phone h3{font-family:var(--head);font-size:1.3rem;font-weight:650;margin-bottom:.8em}
+.opt{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin-bottom:10px;font:600 .95rem var(--body);color:var(--deep)}
+.opt.on{border-color:var(--berry);background:var(--pink)}.opt.on::after{content:"✓";color:var(--berry)}
+.phone .cap{margin:14px 0 0;font-size:.78rem;color:var(--muted);text-align:center}
+.tag{position:absolute;right:-8px;top:-14px;background:var(--berry);color:#fff;font:700 .76rem var(--body);padding:7px 13px;border-radius:999px;box-shadow:0 8px 18px rgba(163,36,109,.35)}
+.trust{background:var(--pink);border-top:1px solid var(--pink2);border-bottom:1px solid var(--pink2)}
+.trust ul{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.trust li{font:650 .95rem var(--body);color:var(--deep);display:flex;gap:10px;align-items:center}
+.trust li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--berry);flex:none}
+section{padding:84px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
+.card{border:1px solid var(--line);border-radius:22px;padding:28px;background:#fff;transition:transform .2s,box-shadow .2s;box-shadow:0 6px 20px rgba(125,24,83,.05)}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(125,24,83,.14)}
+.card .ic{width:52px;height:52px;border-radius:16px;background:var(--pink);display:grid;place-items:center;margin-bottom:16px}
+.card svg{width:28px;height:28px;stroke:var(--berry);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card p{margin:0;color:var(--muted);font-size:1rem}
+.band{background:linear-gradient(135deg,var(--berry2),var(--deep));color:#fbe6f0}
+.band h2,.band h3{color:#fff}.band .lede{color:#e9c3d6}
+.steps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px;list-style:none;padding:0;counter-reset:s}
+.steps::before{content:"";position:absolute;left:8%;right:8%;top:27px;height:2px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.55) 0 8px,transparent 8px 16px)}
+.steps li{counter-increment:s;position:relative;text-align:center}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:56px;height:56px;margin:0 auto 14px;border-radius:50%;background:#fff;font:700 1.5rem var(--head);color:var(--berry);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.steps p{color:#e9c3d6;font-size:.98rem;margin:0 auto}
+.topics{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.topics span{border:1px solid var(--pink2);border-radius:999px;padding:11px 22px;font:600 .95rem var(--body);color:var(--berry2);background:var(--pink)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.panel{border-radius:24px;padding:30px;background:var(--pink);border:1px solid var(--pink2)}
+.panel ul{margin:.4em 0 0;padding-left:1.2em}.panel li{margin-bottom:.55em}
+.seal{display:inline-block;margin:6px 0 14px}.seal img{display:block;width:90px;height:auto}.sealtxt{display:inline-block;border:1px solid var(--pink2);background:var(--pink);color:var(--berry2);border-radius:999px;padding:8px 16px;font:600 .85rem var(--body)}
+details{border-top:1px solid var(--line);padding:18px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:650 1.05rem var(--body);color:var(--deep);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--berry);font-size:1.5rem;line-height:1}details[open] summary::after{content:"–"}
+details p{margin:.8em 0 0;color:var(--muted)}
+.final{text-align:center;border-radius:30px;padding:64px 24px;color:#fbe6f0;background:radial-gradient(ellipse at top,#c23a86,var(--berry2) 55%,var(--deep));box-shadow:0 30px 70px rgba(125,24,83,.3)}
+.final h2{color:#fff}.final h2 em{color:#ffd3e8}.final p{margin-left:auto;margin-right:auto}.final .row{justify-content:center}
+.legal{border-top:1px solid var(--line);padding:36px 0 40px;color:var(--muted);font-size:.88rem}.legal p{max-width:88ch}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(255,250,252,.95);border-top:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:10;backdrop-filter:blur(8px)}
+.sticky span{font:600 .9rem var(--body);color:var(--deep)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in,.nojs .rv{opacity:1;transform:none}
+@media (max-width:900px){.hero,.split{grid-template-columns:1fr;gap:34px}.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr;row-gap:30px}.steps::before{display:none}.trust ul{grid-template-columns:1fr 1fr}nav a.l{display:none}section{padding:58px 0}.tag{right:10px}.logo{height:46px}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}.sticky span{display:none}.sticky .btn{width:100%;text-align:center}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body class="nojs">
+<div class="notice">Educational information only. Not medical advice. Prescription required. Compounded medications are not FDA-approved. Adults 21+ in the states we serve.</div>
+
+<div style="position:relative">
+<div class="heroBg"></div>
+<div class="wrap">
+  <header class="top">
+    <a href="#top" aria-label="Doctor Peppies home"><img class="logo" src="data:image/png;base64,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" alt="Doctor Peppies" width="270" height="54"></a>
+    <nav aria-label="Page sections">
+      <a class="l" href="#how">How it works</a><a class="l" href="#care">Your care</a><a class="l" href="#faq">FAQ</a>
+      <a class="btn sm" href="https://www.doctorpeppies.com/assessment">Book appointment</a>
+    </nav>
+  </header>
+  <main id="top">
+    <div class="hero">
+      <div>
+        <span class="pill"><i></i>Licensed U.S. providers · Prescription only</span>
+        <h1>See a <em>licensed provider</em> online, from home.</h1>
+        <p class="lead">Book an appointment and answer a secure health questionnaire. An independent licensed U.S. provider reviews it and decides whether a prescription is right for you.</p>
+        <div class="row">
+          <a class="btn" href="https://www.doctorpeppies.com/assessment">Book appointment</a>
+          <a class="btn ghost" href="#how">See how it works</a>
+        </div>
+        <div class="checks"><span>Takes a few minutes</span><span>No commitment</span><span>Provider decides</span></div>
+      </div>
+      <div class="phone" role="img" aria-label="Illustration of the online appointment booking flow">
+        <span class="tag">Illustration</span>
+        <div class="meta"><span>Book your appointment</span><span>Step 2 of 4</span></div>
+        <div class="bar"><b></b></div>
+        <h3>What would you like to talk to a provider about?</h3>
+        <div class="opt on">Healthy aging</div>
+        <div class="opt">Recovery</div>
+        <div class="opt">Sleep and mind</div>
+        <p class="cap">Sample screen. Your questions will differ. A provider reviews your answers.</p>
+      </div>
+    </div>
+  </main>
+</div>
+</div>
+
+<div class="trust"><div class="wrap"><ul>
+  <li>Licensed U.S. providers</li><li>Licensed 503A pharmacies</li><li>Every order reviewed</li><li>Private and secure</li>
+</ul></div></div>
+
+<div class="wrap">
+  <section id="why" class="rv">
+    <h2>Why people <em>start here</em></h2>
+    <p class="lede">Care that fits around your life, with a provider making the medical decisions.</p>
+    <div class="cards">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div><h3>Care from home</h3><p>Complete a secure health questionnaire online. No waiting room and no travel.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg></div><h3>A provider decides</h3><p>An independent licensed provider in your state reviews your history and decides whether a prescription is appropriate.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></div><h3>Pharmacy-prepared, delivered</h3><p>If prescribed, a licensed U.S. pharmacy prepares it and ships it with instructions from your care team.</p></div>
+    </div>
+  </section>
+</div>
+
+<div class="band"><div class="wrap">
+  <section id="how" class="rv">
+    <h2>How it works</h2>
+    <p class="lede">Four steps from booking to delivery.</p>
+    <ol class="steps">
+      <li><h3>Book your appointment</h3><p>Tell us what you’d like to talk about.</p></li>
+      <li><h3>Answer health questions</h3><p>Share your history, goals and medications securely.</p></li>
+      <li><h3>Provider review</h3><p>A licensed provider reviews, may message you, and decides whether to prescribe.</p></li>
+      <li><h3>Pharmacy ships</h3><p>If prescribed, a licensed U.S. pharmacy prepares and sends your order.</p></li>
+    </ol>
+  </section>
+</div></div>
+
+<div class="wrap">
+  <section id="topics" class="rv">
+    <h2>What you can <em>talk about</em></h2>
+    <p class="lede">Your provider can discuss a range of wellness goals. What’s appropriate depends on your health, your state and the provider’s judgment, and some people won’t be prescribed anything.</p>
+    <div class="topics"><span>Healthy aging</span><span>Recovery</span><span>Sleep and mind</span><span>Hair and skin</span></div>
+  </section>
+
+  <section id="care" class="rv">
+    <div class="split">
+      <div>
+        <h2>Held to <em>pharmacy standards</em></h2>
+        <p>Compounded medications are not FDA-approved, and the FDA does not review them for safety, effectiveness or quality. That makes who prepares them important.</p>
+        <p>Every prescription is compounded for an individual patient by a state-licensed U.S. 503A pharmacy, using ingredients from FDA-registered suppliers, and our pharmacy partners follow USP standards for sterile preparations.</p>
+        <p class="small">You can see our provider and pharmacy partners and the states we serve on the main site.</p>
+        <a class="seal" href="https://www.legitscript.com/websites/?checker_keywords=doctorpeppies.com" target="_blank" rel="noopener" title="Verify LegitScript Approval for www.doctorpeppies.com"><img src="https://static.legitscript.com/seals/52687412.png" alt="Verify Approval for www.doctorpeppies.com" width="90" height="108" onerror="this.onerror=null;var t=document.createElement('span');t.className='sealtxt';t.textContent='Verify LegitScript certification';this.replaceWith(t)"></a>
+      </div>
+      <div class="panel">
+        <h3>Good to know before you start</h3>
+        <ul>
+          <li>Prescription only. A licensed provider decides.</li>
+          <li>Compounded medications are not FDA-approved and are not the same as brand-name medicines.</li>
+          <li>Availability depends on your state and pharmacy confirmation.</li>
+          <li>Your health information is encrypted and shared only with the people involved in your care.</li>
+          <li>In an emergency, call 911.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="rv">
+    <h2>Questions, <em>answered</em></h2>
+    <details><summary>Do I need a prescription?</summary><p>Yes. Every product is prescription only. An independent licensed provider reviews your order before anything is prescribed.</p></details>
+    <details><summary>Who reviews my order?</summary><p>A licensed U.S. provider in your state. They may message you with questions and decide whether a prescription is appropriate.</p></details>
+    <details><summary>What if the provider doesn’t approve my order?</summary><p>It won’t be prescribed or shipped. The provider may explain why or suggest other options.</p></details>
+    <details><summary>Are compounded medications FDA-approved?</summary><p>No. They are prepared by a licensed pharmacy for an individual patient, and the FDA does not review them for safety, effectiveness or quality.</p></details>
+    <details><summary>Is my information private?</summary><p>Your information is encrypted and only shared with your provider and the pharmacy that fills your prescription.</p></details>
+    <details><summary>Who can use the service?</summary><p>Adults aged 21 and over in the states we serve. Check the States We Serve page for the current list.</p></details>
+  </section>
+
+  <section class="rv">
+    <div class="final">
+      <h2>Ready to <em>book?</em></h2>
+      <p>It takes a few minutes. A licensed provider then decides whether treatment is appropriate for you.</p>
+      <div class="row"><a class="btn white" href="https://www.doctorpeppies.com/assessment">Book appointment</a></div>
+    </div>
+  </section>
+
+  <footer class="legal">
+    <p><strong style="color:var(--deep)">Doctor Peppies</strong> · Est. 2026</p>
+    <p>Doctor Peppies Rx Inc. is a technology platform. Medical care is provided by independent licensed providers. Prescriptions are filled by licensed U.S. 503A compounding pharmacies. Compounded medications are not FDA-approved. This page is general information and not medical advice, and is not intended to diagnose, treat, cure or prevent any disease. Product availability depends on your state, your provider’s judgment and pharmacy confirmation.</p>
+    <p>Questions? <a href="mailto:support@doctorpeppies.com">support@doctorpeppies.com</a></p>
+    <a class="seal" href="https://www.legitscript.com/websites/?checker_keywords=doctorpeppies.com" target="_blank" rel="noopener" title="Verify LegitScript Approval for www.doctorpeppies.com"><img src="https://static.legitscript.com/seals/52687412.png" alt="Verify Approval for www.doctorpeppies.com" width="90" height="108" onerror="this.onerror=null;var t=document.createElement('span');t.className='sealtxt';t.textContent='Verify LegitScript certification';this.replaceWith(t)"></a>
+    <p>
+      <a href="https://www.doctorpeppies.com/states-we-serve">States We Serve</a> ·
+      <a href="https://www.doctorpeppies.com/provider-network-pharmacy">Provider Network &amp; Pharmacy</a> ·
+      <a href="https://www.doctorpeppies.com/privacy">Privacy Policy</a> ·
+      <a href="https://www.doctorpeppies.com/terms">Terms of Service</a> ·
+      <a href="https://www.doctorpeppies.com/telehealth-consent">Telehealth Consent</a> ·
+      <a href="https://www.doctorpeppies.com/consumer-health-data-privacy">Consumer Health Data Privacy</a>
+    </p>
+  </footer>
+</div>
+
+<div class="sticky"><span>Prescription only. A licensed provider decides.</span><a class="btn sm" href="https://www.doctorpeppies.com/assessment">Book appointment</a></div>
+
+<script>
+(function(){
+  document.body.classList.remove('nojs');
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
